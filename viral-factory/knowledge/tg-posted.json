@@ -1,6 +1,6 @@
 {
-  "count": 29,
-  "updated_at": "2026-11-30T18:29:58.731Z",
+  "count": 30,
+  "updated_at": "2026-12-02T01:22:16.356Z",
   "posted": [
     {
       "post_id": "tg_20261104_20261104_175016_38fa44",
@@ -435,6 +435,21 @@
         "utc": "2026-11-30T18:29:58.730Z",
         "msk": "2026-11-30 21:29:58 MSK (UTC+3)",
         "logString": "[UTC: 2026-11-30T18:29:58.730Z | MSK: 2026-11-30 21:29:58 MSK (UTC+3)]"
+      }
+    },
+    {
+      "post_id": "tg_20261129_20261129_180933_3d14f8",
+      "telegram_message_id": 58,
+      "content_hash": "6799ec41c84939bf",
+      "type": "photo",
+      "text_preview": "Заглянул в бачок тормозной — а там чернота.\n\nМоя тормозная жидкость темнее, чем ",
+      "topic": "чёрная тормозная жидкость",
+      "image_path": "/home/runner/work/avtohabr-autopost/avtohabr-autopost/viral-factory/images/funny/mascot_brakes.jpg",
+      "published_at": "2026-12-02T01:22:16.355Z",
+      "timing": {
+        "utc": "2026-12-02T01:22:16.355Z",
+        "msk": "2026-12-02 04:22:16 MSK (UTC+3)",
+        "logString": "[UTC: 2026-12-02T01:22:16.355Z | MSK: 2026-12-02 04:22:16 MSK (UTC+3)]"
       }
     }
   ]
