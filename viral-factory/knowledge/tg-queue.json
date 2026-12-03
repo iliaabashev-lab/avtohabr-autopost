@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "post_id": "tg_20261203_20261203_092228_4e22b0",
+    "content_type": "telegram",
+    "content_hash": "ddd240b29cebbd0a",
+    "text": "🧨 Если стреляет глушитель\n\nСбрасываешь газ — а сзади бахает, как петарда.\n\nХлопки в выхлоп — это смесь или пропуски зажигания. Тянуть нельзя, соседям тоже уже не смешно.\n\nНачните с простого: пропуски зажигания, состояние выхлопа.\n\n—\nОнлайн-запись: https://app.avtohabr.ru\nМы в MAX: https://max.ru/channel_avtohabr • ВК: https://vk.ru/avtohabr",
+    "tone": "serious",
+    "tag": "выхлоп",
+    "topic": "стреляет глушитель",
+    "image_id": null,
+    "image_path": null,
+    "no_image": false,
+    "allow_text_fallback": true,
+    "scheduled_at": "2026-12-03T10:00:00.000Z",
+    "timezone": "Europe/Moscow",
+    "status": "pending",
+    "created_at": "2026-12-03T06:22:28.659Z",
+    "attempts": 0,
+    "max_attempts": 3,
+    "last_error": null,
+    "telegram_message_id": null,
+    "published_at": null
+  },
+  {
+    "post_id": "tg_20261203_20261203_092228_143b09",
+    "content_type": "telegram",
+    "content_hash": "e4f23185cb225a5c",
+    "text": "🫗 Если уходит антифриз\n\nКаждую неделю доливаю антифриз, как кофе по утрам.\n\nПостоянные доливки — это утечка, а не «так бывает». Найти её дешевле, чем перегреть мотор.\n\nНачните с простого: патрубки и хомуты, помпу и радиатор.\n\n—\nОнлайн-запись: https://app.avtohabr.ru\nМы в MAX: https://max.ru/channel_avtohabr • ВК: https://vk.ru/avtohabr",
+    "tone": "serious",
+    "tag": "антифриз",
+    "topic": "уходит антифриз",
+    "image_id": null,
+    "image_path": null,
+    "no_image": false,
+    "allow_text_fallback": true,
+    "scheduled_at": "2026-12-03T14:00:00.000Z",
+    "timezone": "Europe/Moscow",
+    "status": "pending",
+    "created_at": "2026-12-03T06:22:28.678Z",
+    "attempts": 0,
+    "max_attempts": 3,
+    "last_error": null,
+    "telegram_message_id": null,
+    "published_at": null
+  }
+]
