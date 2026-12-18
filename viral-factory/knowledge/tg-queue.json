@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "post_id": "tg_20261218_20261218_150305_f7fd16",
+    "content_type": "telegram",
+    "content_hash": "e1476a78af06c197",
+    "text": "🌡️ Если двигатель перегревается\n\nСтоишь в пробке — и стрелка температуры ползёт вверх.\n\nПерегрев убивает мотор за минуты. Причины простые: термостат, радиатор или помпа.\n\nНачните с простого: уровень антифриза, вентилятор радиатора.\n\n—\nОнлайн-запись: https://app.avtohabr.ru\nМы в MAX: https://max.ru/channel_avtohabr • ВК: https://vk.ru/avtohabr",
+    "tone": "serious",
+    "tag": "перегрев",
+    "topic": "двигатель перегревается",
+    "image_id": null,
+    "image_path": null,
+    "no_image": false,
+    "allow_text_fallback": true,
+    "scheduled_at": "2026-12-18T10:00:00.000Z",
+    "timezone": "Europe/Moscow",
+    "status": "pending",
+    "created_at": "2026-12-18T12:03:05.673Z",
+    "attempts": 0,
+    "max_attempts": 3,
+    "last_error": null,
+    "telegram_message_id": null,
+    "published_at": null
+  },
+  {
+    "post_id": "tg_20261218_20261218_150305_314d4f",
+    "content_type": "telegram",
+    "content_hash": "3abb256aa374f8a0",
+    "text": "Мой ручник держит машину чисто морально\n\nПятница, вечер, пробка на мосту, и вдруг не держит ручник. Мой ручник держал машину до первого ветерка. Я начала парковаться только параллельно бордюру.\n\nЕсли серьёзно: ручник регулируется за 20 минут. На уклоне «почти держит» — это уже происшествие.\n\n—\nОнлайн-запись: https://app.avtohabr.ru\nМы в MAX: https://max.ru/channel_avtohabr • ВК: https://vk.ru/avtohabr",
+    "tone": "funny",
+    "tag": "ручник",
+    "topic": "не держит ручник",
+    "image_id": null,
+    "image_path": null,
+    "no_image": false,
+    "allow_text_fallback": true,
+    "scheduled_at": "2026-12-18T14:00:00.000Z",
+    "timezone": "Europe/Moscow",
+    "status": "pending",
+    "created_at": "2026-12-18T12:03:05.674Z",
+    "attempts": 0,
+    "max_attempts": 3,
+    "last_error": null,
+    "telegram_message_id": null,
+    "published_at": null
+  }
+]
