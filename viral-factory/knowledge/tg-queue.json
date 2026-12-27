@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "post_id": "tg_20261227_20261227_214306_32b2a5",
+    "content_type": "telegram",
+    "content_hash": "4ff9d0223c8c724c",
+    "text": "🌧️ Дворники размазывают, а не чистят\n\nНочь, пустая трасса, и тут дворники мажут по стеклу. Обычно такое откладывают до ТО.\n\nЩётки дворников живут около полугода. Новые стоят недорого, а видимость в дождь важнее всего.\n\nЧто посмотреть: резинка без трещин, незамерзайка в бачке, форсунки не забиты.\n\n—\nОнлайн-запись: https://app.avtohabr.ru\nМы в MAX: https://max.ru/channel_avtohabr • ВК: https://vk.ru/avtohabr",
+    "tone": "serious",
+    "tag": "дворники",
+    "topic": "дворники мажут по стеклу",
+    "image_id": null,
+    "image_path": null,
+    "no_image": false,
+    "allow_text_fallback": true,
+    "scheduled_at": "2026-12-27T10:00:00.000Z",
+    "timezone": "Europe/Moscow",
+    "status": "pending",
+    "created_at": "2026-12-27T18:43:06.388Z",
+    "attempts": 0,
+    "max_attempts": 3,
+    "last_error": null,
+    "telegram_message_id": null,
+    "published_at": null
+  },
+  {
+    "post_id": "tg_20261227_20261227_214306_62d011",
+    "content_type": "telegram",
+    "content_hash": "296613d2a701bf50",
+    "text": "🚪 Багажник закрывается с пятого раза\n\n«Едет же, значит терпит». Не всегда: замок багажника чистится и смазывается за полчаса. Или меняется, если совсем устал.\n\nЧем дольше так ездить, тем больше работы потом. Проверьте механизм замка, уплотнитель крышки, тяги и приводы.\n\n—\nОнлайн-запись: https://app.avtohabr.ru\nМы в MAX: https://max.ru/channel_avtohabr • ВК: https://vk.ru/avtohabr",
+    "tone": "serious",
+    "tag": "багажник",
+    "topic": "заел замок багажника",
+    "image_id": null,
+    "image_path": null,
+    "no_image": false,
+    "allow_text_fallback": true,
+    "scheduled_at": "2026-12-27T14:00:00.000Z",
+    "timezone": "Europe/Moscow",
+    "status": "pending",
+    "created_at": "2026-12-27T18:43:06.389Z",
+    "attempts": 0,
+    "max_attempts": 3,
+    "last_error": null,
+    "telegram_message_id": null,
+    "published_at": null
+  }
+]
